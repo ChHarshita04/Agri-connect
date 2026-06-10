@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Agreements</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="table-container">
+
+    <h1>📄 Farming Agreements</h1>
+
+    <table>
+        <tr>
+            <th>Farmer Phone</th>
+            <th>Location</th>
+            <th>Duration</th>
+            <th>Price</th>
+        </tr>
+
+        {% for agreement in agreements %}
+        <tr>
+            <td>{{ agreement[0] }}</td>
+            <td>{{ agreement[1] }}</td>
+            <td>{{ agreement[2] }}</td>
+            <td>₹{{ agreement[3] }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/owner_dashboard" class="back-btn">
+        ← Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

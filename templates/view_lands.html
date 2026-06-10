@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>My Lands</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="lands-container">
+
+```
+<h1>🌾 My Added Lands</h1>
+
+<table class="lands-table">
+
+    <tr>
+        <th>Location</th>
+        <th>Land Type</th>
+        <th>Acres</th>
+    </tr>
+
+    {% for land in my_lands %}
+    <tr>
+        <td>{{ land[0] }}</td>
+        <td>{{ land[1] }}</td>
+        <td>{{ land[2] }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+
+<a href="/owner_dashboard" class="back-btn">
+    ← Back to Dashboard
+</a>
+```
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - AgriConnect</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <form method="POST" action="/login">
+
+        <h1>Login</h1>
+
+        <input type="text"
+               name="phone"
+               placeholder="Phone Number"
+               maxlength="10"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Password"
+               required>
+
+        <button type="submit"
+                class="continue-btn">
+
+            Login
+
+        </button>
+
+
+        <p style="text-align:center; margin-top:15px; color:#555;">
+
+            Don't have an account?
+
+            <a href="/register"
+               style="color:green; font-weight:bold;">
+
+               Register
+
+            </a>
+
+        </p>
+
+    </form>
+
+</div>
+
+</body>
+</html>

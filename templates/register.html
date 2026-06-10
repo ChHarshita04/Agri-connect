@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - AgriConnect</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <form method="POST" action="/register">
+        <h2 style="color: green;">🌾 AgriConnect</h2>
+
+        <h2>Register</h2>
+
+        <!-- Common fields -->
+        <input type="text"
+               name="name"
+               placeholder="Name"
+               required>
+
+        <input type="text"
+               name="phone"
+               placeholder="Phone Number"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Create Password"
+               required>
+
+        <input type="password"
+               name="confirm_password"
+               placeholder="Confirm Password"
+               required>
+
+
+        <h3 style="color:black;">Select Role</h3>
+
+        <!-- Role buttons -->
+        <div class="role-buttons">
+
+            <button type="button"
+                    class="role-btn"
+                    onclick="selectRole('farmer')">
+                👨‍🌾 Farmer
+            </button>
+
+            <button type="button"
+                    class="role-btn"
+                    onclick="selectRole('owner')">
+                🌾 Landowner
+            </button>
+
+        </div>
+
+
+        <!-- Hidden role input -->
+        <input type="hidden"
+               name="role"
+               id="role-input">
+
+
+        <!-- Farmer fields -->
+        <div id="farmer-fields"
+             style="display:none;">
+
+            <input type="text"
+                   name="location"
+                   placeholder="Location">
+
+            <label>Upload Photo</label><br>
+
+            <input type="file"
+                   name="farmer_photo">
+
+        </div>
+
+
+        <!-- Owner fields -->
+        <div id="owner-fields"
+             style="display:none;">
+
+            <input type="text"
+                   name="location"
+                   placeholder="Location">
+
+    
+
+        </div>
+
+
+        <!-- Submit button -->
+        <button type="submit"
+                class="continue-btn">
+            Submit
+        </button>
+
+
+        <p style="color:black;">
+            Already have an account?
+            <a href="/login">Login</a>
+        </p>
+
+    </form>
+
+</div>
+
+
+<script>
+
+function selectRole(role){
+
+    document.getElementById("role-input").value = role;
+
+    document.getElementById("farmer-fields").style.display = "none";
+    document.getElementById("owner-fields").style.display = "none";
+
+
+    if(role=="farmer"){
+        document.getElementById("farmer-fields").style.display = "block";
+    }
+
+    else if(role=="owner"){
+        document.getElementById("owner-fields").style.display = "block";
+    }
+}
+
+</script>
+
+</body>
+</html>

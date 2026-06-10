@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Agreement</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="agreement-box">
+
+```
+<h1>📄 Farming Agreement</h1>
+
+<form method="POST">
+
+    <input type="hidden" name="owner_phone"
+           value="{{ request.args.get('owner_phone') }}">
+
+    <input type="hidden" name="location"
+           value="{{ request.args.get('location') }}">
+
+    <div class="agreement-info">
+        <strong>Land Location:</strong>
+        {{ request.args.get('location') }}
+    </div>
+
+    <label>Agreement Duration</label>
+    <input type="text"
+           name="duration"
+           placeholder="Example: 6 Months"
+           required>
+
+    <label>Agreement Amount</label>
+    <input type="text"
+           name="price"
+           placeholder="Example: ₹50,000"
+           required>
+
+   <label class="checkbox-container">
+    <input type="checkbox" required>
+    I agree to the terms and conditions of this farming agreement.
+</label>
+    <button type="submit" class="continue-btn">
+        Submit Agreement
+    </button>
+
+</form>
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Farmer Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="lands-container">
+
+```
+<h1>👨‍🌾 Farmer Dashboard</h1>
+
+<table class="lands-table">
+
+    <tr>
+        <th>Landowner Name</th>
+        <th>Land Type</th>
+        <th>Acres</th>
+        <th>Phone Number</th>
+        <th>Agreement</th>
+    </tr>
+
+    {% for land in lands %}
+    <tr>
+
+        <td>{{ land[0] }}</td>
+
+        <td>{{ land[3] }}</td>
+
+        <td>{{ land[4] }}</td>
+
+        <td>
+            <a href="tel:{{ land[1] }}">
+                {{ land[1] }}
+            </a>
+        </td>
+
+        <td>
+            <a class="agreement-btn"
+               href="/agreement?owner_phone={{ land[1] }}&location={{ land[2] }}">
+                Create Agreement
+            </a>
+        </td>
+
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+
+<a href="/logout" class="logout-btn">
+    Logout
+</a>
+```
+
+</div>
+
+</body>
+</html>

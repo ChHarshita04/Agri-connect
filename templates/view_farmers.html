@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>View Farmers</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="lands-container">
+
+```
+<h1>👨‍🌾 Available Farmers</h1>
+
+<table class="lands-table">
+
+    <tr>
+        <th>Farmer Name</th>
+        <th>Phone Number</th>
+        <th>Contact</th>
+    </tr>
+
+    {% for farmer in farmers %}
+    <tr>
+        <td>{{ farmer[0] }}</td>
+
+        <td>{{ farmer[1] }}</td>
+
+        <td>
+            <a class="call-btn"
+               href="tel:{{ farmer[1] }}">
+               📞 Call
+            </a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+
+<a href="/owner_dashboard" class="back-btn">
+    ← Back to Dashboard
+</a>
+```
+
+</div>
+
+</body>
+</html>

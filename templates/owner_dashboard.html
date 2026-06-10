@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landowner Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <h1>🏡 Landowner Dashboard</h1>
+
+    <a href="/addland" class="dashboard-card">
+        ➕ Add New Land
+    </a>
+
+    <a href="/view_lands" class="dashboard-card">
+        🌾 View My Lands
+    </a>
+
+    <a href="/view_farmers" class="dashboard-card">
+        👨‍🌾 View Farmers
+    </a>
+
+    <a href="/view_agreements" class="dashboard-card">
+        📄 View Agreements
+    </a>
+
+    <a href="/logout" class="dashboard-card logout-btn">
+        🚪 Logout
+    </a>
+
+</div>
+
+</body>
+</html>

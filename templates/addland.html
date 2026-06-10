@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Add Land</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-box">
+
+```
+<h1>🌾 Add New Land</h1>
+
+<form method="POST">
+
+    <label>Location</label>
+    <input type="text"
+           name="location"
+           placeholder="Enter Location"
+           required>
+
+    <label>Land Type</label>
+    <input type="text"
+           name="land_type"
+           placeholder="Example: Red Soil, Wet Land"
+           required>
+
+    <label>Number of Acres</label>
+    <input type="text"
+           name="acres"
+           placeholder="Enter Acres"
+           required>
+
+    <button type="submit" class="continue-btn">
+        Add Land
+    </button>
+
+</form>
+
+<br>
+
+<a href="/owner_dashboard" class="back-btn">
+    ← Back to Dashboard
+</a>
+```
+
+</div>
+
+</body>
+</html>

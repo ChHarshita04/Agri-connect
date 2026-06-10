@@ -1,0 +1,301 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#eef2f3;
+}
+
+h1{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:30px;
+}
+
+/* ==========================
+   HOME PAGE
+========================== */
+
+.circle-box{
+    width:600px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:50px;
+}
+
+.language-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px 0;
+}
+
+.lang-btn{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* ==========================
+   LOGIN & REGISTER
+========================== */
+
+.form-box{
+    width:600px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-box input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+.role-buttons{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.role-btn{
+    flex:1;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.role-btn:hover{
+    background:#1b5e20;
+}
+
+.continue-btn{
+    width:100%;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.continue-btn:hover{
+    background:#1b5e20;
+}
+
+/* ==========================
+   DASHBOARD
+========================== */
+
+.dashboard-container{
+    width:450px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.dashboard-card{
+    display:block;
+    text-decoration:none;
+    color:#2e7d32;
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+    font-size:28px;
+    font-weight:bold;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:visited{
+    color:#2e7d32;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   TABLE PAGES
+========================== */
+
+.table-container{
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+th{
+    background:#2e7d32;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+tr:hover{
+    background:#f1f8e9;
+}
+
+/* ==========================
+   AGREEMENT PAGE
+========================== */
+
+.agreement-box{
+    width:600px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.agreement-box p{
+    font-size:18px;
+}
+
+.agreement-box input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+.agreement-box button{
+    width:100%;
+    padding:12px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.agreement-box button:hover{
+    background:#1b5e20;
+}
+
+/* ==========================
+   CHECKBOX
+========================== */
+
+.checkbox-container{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    gap:10px;
+    margin:20px 0;
+    font-size:18px;
+}
+
+.checkbox-container input[type="checkbox"]{
+    width:auto !important;
+    margin:0;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#2e7d32;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.back-btn:hover{
+    background:#1b5e20;
+}
+
+.logout-btn{
+    display:inline-block;
+    background:red;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.logout-btn:hover{
+    background:darkred;
+}
+
+.call-btn{
+    background:#2e7d32;
+    color:white;
+    padding:8px 15px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.call-btn:hover{
+    background:#1b5e20;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .form-box,
+    .agreement-box,
+    .dashboard-container,
+    .circle-box{
+        width:90%;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    th,
+    td{
+        padding:10px;
+    }
+}
